@@ -79,15 +79,34 @@ src/
 - FAQ-аккордеон, отзывы, тарифы, галерея «до/после»
 - Базовые SEO-meta в `index.html` и смена заголовка на страницах
 
-## Git
+## Git и GitHub
 
-Репозиторий готов к первому коммиту: настроены `.gitignore`, форматирование и линтинг.
+Локально уже выполнены `git init`, первый коммит и ветка `main`.
 
-```bash
-git init
-git add .
-git commit -m "feat: initial CleanSpace Vite landing"
-```
+### Опубликовать на GitHub
+
+1. Установите [GitHub CLI](https://cli.github.com/) (если ещё нет) и войдите:
+
+   ```bash
+   gh auth login
+   ```
+
+   Выберите GitHub.com → HTTPS → авторизацию через браузер или токен.
+
+2. В каталоге проекта создайте удалённый репозиторий и отправьте код одной командой (подставьте имя репозитория):
+
+   ```bash
+   gh repo create YOUR-REPO-NAME --public --source=. --remote=origin --push
+   ```
+
+   Либо создайте пустой репозиторий на [github.com/new](https://github.com/new), затем:
+
+   ```bash
+   git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
+   git push -u origin main
+   ```
+
+При необходимости скрипт `scripts/push-to-github.ps1` создаёт репозиторий и пушит после успешной `gh auth`.
 
 ## Лицензия
 
