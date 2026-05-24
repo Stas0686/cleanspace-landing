@@ -90,7 +90,7 @@ export function CleaningCalculator() {
           key={formatted}
           initial={{ opacity: 0.5, y: 6 }}
           animate={{ opacity: 1, y: 0 }}
-          className="rounded-2xl bg-gradient-to-r from-brand-600/90 to-brand-500/90 p-5 text-white shadow-soft"
+          className="rounded-2xl bg-brand-800 p-5 text-surface-50 shadow-lift ring-1 ring-accent-500/25"
         >
           <p className="text-xs uppercase tracking-[0.2em] text-white/80">
             Итого ориентир

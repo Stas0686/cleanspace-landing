@@ -1,5 +1,4 @@
 import { motion, AnimatePresence } from 'framer-motion'
-import { Sparkles } from 'lucide-react'
 
 export function PageLoader({ show }) {
   return (
@@ -7,25 +6,32 @@ export function PageLoader({ show }) {
       {show ? (
         <motion.div
           key="loader"
-          className="fixed inset-0 z-[200] flex items-center justify-center bg-surface-50/90 backdrop-blur-md"
+          className="fixed inset-0 z-[200] flex items-center justify-center bg-surface-50"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          transition={{ duration: 0.35 }}
+          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
         >
           <motion.div
-            className="flex flex-col items-center gap-4"
-            initial={{ scale: 0.9, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            transition={{ duration: 0.35 }}
+            className="flex flex-col items-center gap-6"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45 }}
           >
             <motion.div
-              animate={{ rotate: 360 }}
-              transition={{ repeat: Infinity, duration: 1.1, ease: 'linear' }}
-              className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-600 to-brand-400 text-white shadow-soft"
+              className="relative flex h-20 w-20 items-center justify-center"
+              initial={{ scale: 0.85 }}
+              animate={{ scale: 1 }}
+              transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             >
-              <Sparkles className="h-8 w-8" />
+              <span className="absolute inset-0 rounded-full border border-brand-500/20" />
+              <motion.span
+                className="absolute inset-1 rounded-full border-2 border-transparent border-t-accent-500 border-r-brand-600"
+                animate={{ rotate: 360 }}
+                transition={{ repeat: Infinity, duration: 1.2, ease: 'linear' }}
+              />
+              <span className="font-display text-2xl font-medium text-brand-700">CS</span>
             </motion.div>
-            <p className="font-display text-sm font-semibold tracking-wide text-surface-900/70">
+            <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.35em] text-surface-900/40">
               CleanSpace
             </p>
           </motion.div>

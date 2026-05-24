@@ -9,7 +9,7 @@ export function FAQSection() {
   const [openId, setOpenId] = useState(faqItems[0]?.id)
 
   return (
-    <section id="faq" className="px-4 py-20 sm:px-6 lg:px-8">
+    <section id="faq" className="px-4 py-24 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-3xl">
         <SectionHeading
           eyebrow="FAQ"

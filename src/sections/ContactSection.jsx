@@ -30,7 +30,7 @@ const contacts = [
 
 export function ContactSection() {
   return (
-    <section id="contact" className="px-4 py-20 sm:px-6 lg:px-8">
+    <section id="contact" className="px-4 py-24 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           eyebrow="Контакты"
@@ -44,7 +44,7 @@ export function ContactSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: '-60px' }}
             transition={{ duration: 0.45 }}
-            className="space-y-4 rounded-[2rem] border border-white/60 bg-white/70 p-6 shadow-glass backdrop-blur-xl sm:p-8"
+            className="card-editorial space-y-4 p-6 sm:p-8"
           >
             {contacts.map((item) => {
               const Icon = item.icon

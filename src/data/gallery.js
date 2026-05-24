@@ -3,9 +3,9 @@ export const galleryPairs = [
     id: 'g1',
     title: 'Гостиная после релокейта',
     before:
-      'https://images.unsplash.com/photo-1527515637462-daeff8724ad1?w=800&h=600&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop&q=80',
     after:
-      'https://images.unsplash.com/photo-1584622650111-993a426f16d4?w=800&h=600&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop&q=80',
   },
   {
     id: 'g2',

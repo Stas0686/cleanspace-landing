@@ -9,7 +9,7 @@ import { CleaningCalculator } from '@/components/CleaningCalculator'
 
 export function PricingSection() {
   return (
-    <section id="pricing" className="px-4 py-20 sm:px-6 lg:px-8">
+    <section id="pricing" className="section-band px-4 py-24 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           eyebrow="Тарифы"
@@ -29,24 +29,25 @@ export function PricingSection() {
                 className={plan.highlighted ? 'md:-translate-y-2' : ''}
               >
                 <GlassPanel
-                  className={`flex h-full flex-col p-6 ${
+                  className={`relative flex h-full flex-col p-6 ${
                     plan.highlighted
-                      ? 'border-brand-400/60 bg-gradient-to-b from-white/90 to-brand-500/10 ring-2 ring-brand-400/50'
+                      ? 'ring-2 ring-accent-500/50 bg-gradient-to-b from-white/95 to-accent-500/8'
                       : ''
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-2">
-                    <div>
-                      <p className="text-xs font-semibold uppercase tracking-wide text-brand-700">
-                        {plan.name}
-                      </p>
-                      <p className="text-sm text-surface-600">{plan.tagline}</p>
-                    </div>
-                    {plan.highlighted ? (
-                      <span className="rounded-full bg-surface-900 px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-white">
-                        топ
-                      </span>
-                    ) : null}
+                  {plan.highlighted ? (
+                    <span
+                      className="absolute right-4 top-4 shrink-0 rounded-full bg-accent-500 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand-800"
+                      title="Популярный тариф"
+                    >
+                      Топ
+                    </span>
+                  ) : null}
+                  <div className={plan.highlighted ? 'pr-12' : ''}>
+                    <p className="text-xs font-semibold uppercase tracking-wide text-brand-700">
+                      {plan.name}
+                    </p>
+                    <p className="text-sm text-surface-600">{plan.tagline}</p>
                   </div>
                   <p className="mt-6 font-display text-4xl font-semibold text-surface-900">
                     от {new Intl.NumberFormat('ru-RU').format(plan.priceFrom)}

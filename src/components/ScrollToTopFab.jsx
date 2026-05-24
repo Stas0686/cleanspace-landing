@@ -15,7 +15,7 @@ export function ScrollToTopFab() {
           exit={{ opacity: 0, y: 16 }}
           transition={{ duration: 0.25 }}
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="fixed bottom-6 left-6 z-50 flex h-12 w-12 items-center justify-center rounded-2xl border border-white/60 bg-white/90 text-brand-700 shadow-glass backdrop-blur-xl transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
+          className="fixed bottom-6 left-6 z-50 flex h-12 w-12 items-center justify-center rounded-full border border-surface-200/80 bg-surface-50/90 text-brand-700 shadow-soft backdrop-blur-xl transition hover:bg-white hover:text-accent-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
           aria-label="Наверх"
         >
           <ArrowUp className="h-5 w-5" />

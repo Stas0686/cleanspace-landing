@@ -21,15 +21,16 @@ export function ServicesPage() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45 }}
-            className="rounded-[2rem] border border-white/60 bg-gradient-to-r from-brand-600/90 via-brand-500 to-sky-500 p-8 text-white shadow-soft sm:p-10"
+            className="relative overflow-hidden rounded-[2rem] bg-brand-800 p-8 text-surface-50 shadow-lift ring-1 ring-accent-500/20 sm:p-10"
           >
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-white/80">
+            <div className="absolute -right-20 -top-20 h-56 w-56 rounded-full bg-accent-500/15 blur-3xl" aria-hidden="true" />
+            <p className="relative text-[10px] font-semibold uppercase tracking-[0.28em] text-accent-400">
               Каталог услуг
             </p>
-            <h1 className="mt-4 font-display text-3xl font-semibold sm:text-4xl">
+            <h1 className="relative mt-4 font-display text-4xl font-medium sm:text-5xl">
               Полный спектр клининга — от ламината до фасадного стекла
             </h1>
-            <p className="mt-4 max-w-2xl text-sm text-white/90 sm:text-base">
+            <p className="relative mt-4 max-w-2xl font-sans text-sm text-white/75 sm:text-base">
               Соберите комбинацию услуг под проект: жилая недвижимость, коммерция или
               event. Каждое направление сопровождает отдельный супервайзер.
             </p>

@@ -6,7 +6,7 @@ import { reviews } from '@/data/reviews'
 
 export function ReviewsSection() {
   return (
-    <section id="reviews" className="px-4 py-20 sm:px-6 lg:px-8">
+    <section id="reviews" className="px-4 py-24 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           eyebrow="Отзывы"
@@ -23,7 +23,7 @@ export function ReviewsSection() {
               viewport={{ once: true, margin: '-40px' }}
               transition={{ delay: index * 0.07, duration: 0.45 }}
             >
-              <GlassPanel className="flex h-full flex-col p-6">
+              <GlassPanel className="flex h-full flex-col p-7 transition hover:shadow-soft">
                 <div className="flex items-center justify-between gap-3">
                   <div
                     className={`flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br ${review.avatarColor} text-sm font-bold text-white shadow-soft`}

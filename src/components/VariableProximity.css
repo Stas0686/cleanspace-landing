@@ -1,0 +1,16 @@
+.variable-proximity {
+  font-family: 'Cormorant', 'Cormorant Garamond', Georgia, serif;
+  font-weight: 500;
+  line-height: inherit;
+  letter-spacing: inherit;
+}
+
+.variable-proximity-accent {
+  color: var(--color-brand-600, #2f4a3e);
+  font-style: italic;
+}
+
+.variable-proximity-muted {
+  color: color-mix(in srgb, var(--color-surface-900, #1c1917) 75%, transparent);
+  font-size: 0.88em;
+}
