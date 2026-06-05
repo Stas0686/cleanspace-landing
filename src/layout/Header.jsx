@@ -18,6 +18,7 @@ const items = [
   { to: '/', label: 'Главная', end: true },
   { to: '/services', label: 'Услуги' },
   { to: '/pricing', label: 'Цены' },
+  { to: '/game', label: 'Игра' },
   { to: '/contacts', label: 'Контакты' },
 ]
 

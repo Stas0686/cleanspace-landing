@@ -24,3 +24,22 @@ export function validateRequestForm({ name, phone, email, message }) {
 export function isFormValid(errors) {
   return Object.keys(errors).length === 0
 }
+
+export function validateGameLeadForm({ name, phone, consent }) {
+  const errors = {}
+
+  if (!name?.trim() || name.trim().length < 2) {
+    errors.name = 'Укажите имя (минимум 2 символа)'
+  }
+
+  const phoneDigits = phone?.replace(/\D/g, '') ?? ''
+  if (phoneDigits.length < 10) {
+    errors.phone = 'Введите корректный номер телефона'
+  }
+
+  if (!consent) {
+    errors.consent = 'Необходимо согласие на обработку данных'
+  }
+
+  return errors
+}

@@ -79,6 +79,22 @@ src/
 - FAQ-аккордеон, отзывы, тарифы, галерея «до/после»
 - Базовые SEO-meta в `index.html` и смена заголовка на страницах
 
+## CleanSpace Challenge (игра)
+
+- Маршрут `/game` — интерактивная мини-игра «убери комнату»
+- Секция на главной с призывом сыграть и получить скидку до 15%
+- Лиды с игры отправляются через `/api/submit-lead` в Telegram и на email
+
+### Настройка отправки лидов
+
+Скопируйте `.env.example` в `.env.local` и заполните переменные в Vercel → Settings → Environment Variables.
+
+**Telegram:** создайте бота через @BotFather, получите `TELEGRAM_BOT_TOKEN`, напишите боту с аккаунта @tat_spb_nsk, затем возьмите `chat_id` из `getUpdates`.
+
+**Email:** для mail.ru укажите `SMTP_USER`, `SMTP_PASS` (пароль приложения) и `LEAD_EMAIL=tat.ngs@mail.ru`.
+
+Локально API работает через `npx vercel dev` (не через `npm run dev`).
+
 ## Git и GitHub
 
 Локально уже выполнены `git init`, первый коммит и ветка `main`.

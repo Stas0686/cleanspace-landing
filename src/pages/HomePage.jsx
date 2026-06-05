@@ -3,6 +3,7 @@ import { HeroSection } from '@/sections/HeroSection'
 import { AboutSection } from '@/sections/AboutSection'
 import { ServicesSection } from '@/sections/ServicesSection'
 import { PricingSection } from '@/sections/PricingSection'
+import { GamePromoSection } from '@/sections/GamePromoSection'
 import { ReviewsSection } from '@/sections/ReviewsSection'
 import { GallerySection } from '@/sections/GallerySection'
 import { FAQSection } from '@/sections/FAQSection'
@@ -19,6 +20,7 @@ export function HomePage() {
       <AboutSection />
       <ServicesSection />
       <PricingSection />
+      <GamePromoSection />
       <ReviewsSection />
       <GallerySection />
       <FAQSection />

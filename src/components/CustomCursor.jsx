@@ -1,4 +1,5 @@
 import { useEffect, useState, useRef } from 'react'
+import { useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useMouse } from '@/hooks/useMouse'
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion'
@@ -25,10 +26,11 @@ function siteHue(clientX) {
 }
 
 export function CustomCursor() {
+  const location = useLocation()
   const mouseState = useMouse()
   const reduced = usePrefersReducedMotion()
   const finePointer = useFinePointer()
-  const active = finePointer && !reduced
+  const active = finePointer && !reduced && !location.pathname.startsWith('/game')
 
   const posRef = useRef({ x: null, y: null })
   const [particles, setParticles] = useState([])
