@@ -3,9 +3,7 @@ import { motion } from 'framer-motion'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Badge } from '@/components/ui/Badge'
 import { galleryPairs } from '@/data/gallery'
-
-const FALLBACK_IMAGE =
-  'https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&h=600&fit=crop&q=80'
+import fallbackPhoto from '@/assets/gallery/g1-after.jpg'
 
 function GalleryImage({ src, alt, className }) {
   const [currentSrc, setCurrentSrc] = useState(src)
@@ -18,7 +16,7 @@ function GalleryImage({ src, alt, className }) {
       loading="lazy"
       decoding="async"
       onError={() => {
-        if (currentSrc !== FALLBACK_IMAGE) setCurrentSrc(FALLBACK_IMAGE)
+        if (currentSrc !== fallbackPhoto) setCurrentSrc(fallbackPhoto)
       }}
     />
   )

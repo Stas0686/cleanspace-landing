@@ -1,26 +1,27 @@
+import g1Before from '@/assets/gallery/g1-before.jpg'
+import g1After from '@/assets/gallery/g1-after.jpg'
+import g2Before from '@/assets/gallery/g2-before.jpg'
+import g2After from '@/assets/gallery/g2-after.jpg'
+import g3Before from '@/assets/gallery/g3-before.jpg'
+import g3After from '@/assets/gallery/g3-after.jpg'
+
 export const galleryPairs = [
   {
     id: 'g1',
     title: 'Гостиная после релокейта',
-    before:
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop&q=80',
-    after:
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop&q=80',
+    before: g1Before,
+    after: g1After,
   },
   {
     id: 'g2',
     title: 'Кухня, финишная полировка',
-    before:
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&h=600&fit=crop&q=80',
-    after:
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&h=600&fit=crop&q=80',
+    before: g2Before,
+    after: g2After,
   },
   {
     id: 'g3',
     title: 'Офис open space',
-    before:
-      'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop&q=80',
-    after:
-      'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&h=600&fit=crop&q=80',
+    before: g3Before,
+    after: g3After,
   },
 ]

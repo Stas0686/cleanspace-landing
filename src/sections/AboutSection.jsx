@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { SectionHeading } from '@/components/ui/SectionHeading'
+import aboutPhoto from '@/assets/gallery/about-team.jpg'
 
 const bullets = [
   'Единый цифровой трекер: статус бригады и чек-лист в реальном времени',
@@ -30,12 +31,12 @@ export function AboutSection() {
             </div>
             <div className="relative overflow-hidden rounded-[2rem] p-1 shadow-soft ring-1 ring-surface-200/80">
               <div className="relative aspect-[5/4] overflow-hidden rounded-[1.85rem]">
-                <div
-                  className="absolute inset-0 bg-cover bg-center"
-                  style={{
-                    backgroundImage:
-                      "url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&q=80')",
-                  }}
+                <img
+                  src={aboutPhoto}
+                  alt="Команда CleanSpace на объекте"
+                  className="absolute inset-0 h-full w-full object-cover object-[50%_25%]"
+                  loading="lazy"
+                  decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-tr from-brand-800/70 via-brand-800/20 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
